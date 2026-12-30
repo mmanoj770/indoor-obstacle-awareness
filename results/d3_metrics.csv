@@ -1,0 +1,102 @@
+experiment,method,measure,mean,min,max,photos
+Gaussian noise,No filter,psnr,22.359,22.176,22.639,6
+Gaussian noise,No filter,ssim,0.405,0.304,0.546,6
+Gaussian noise,Gaussian,psnr,28.416,26.282,30.898,6
+Gaussian noise,Gaussian,ssim,0.763,0.745,0.778,6
+Gaussian noise,Gaussian,ms,0.334,0.282,0.502,6
+Gaussian noise,Median,psnr,26.878,24.154,30.149,6
+Gaussian noise,Median,ssim,0.708,0.668,0.756,6
+Gaussian noise,Median,ms,1.961,1.644,2.636,6
+Gaussian noise,Bilateral,psnr,30.026,28.33,31.204,6
+Gaussian noise,Bilateral,ssim,0.774,0.743,0.803,6
+Gaussian noise,Bilateral,ms,15.756,12.399,26.462,6
+Gaussian noise,Non-local means,psnr,27.612,24.736,29.902,6
+Gaussian noise,Non-local means,ssim,0.753,0.663,0.809,6
+Gaussian noise,Non-local means,ms,696.67,600.903,857.893,6
+Salt-and-pepper noise,No filter,psnr,18.924,18.451,19.336,6
+Salt-and-pepper noise,No filter,ssim,0.425,0.345,0.528,6
+Salt-and-pepper noise,Gaussian,psnr,26.799,25.015,28.617,6
+Salt-and-pepper noise,Gaussian,ssim,0.685,0.667,0.699,6
+Salt-and-pepper noise,Gaussian,ms,0.295,0.244,0.392,6
+Salt-and-pepper noise,Median,psnr,28.351,24.73,33.36,6
+Salt-and-pepper noise,Median,ssim,0.838,0.759,0.909,6
+Salt-and-pepper noise,Median,ms,1.948,1.631,2.735,6
+Salt-and-pepper noise,Bilateral,psnr,18.875,18.354,19.297,6
+Salt-and-pepper noise,Bilateral,ssim,0.383,0.308,0.47,6
+Salt-and-pepper noise,Bilateral,ms,15.392,12.359,18.373,6
+Salt-and-pepper noise,Non-local means,psnr,19.924,19.211,20.791,6
+Salt-and-pepper noise,Non-local means,ssim,0.454,0.4,0.522,6
+Salt-and-pepper noise,Non-local means,ms,723.269,674.082,851.643,6
+Low light,No correction,psnr,11.092,8.566,13.245,6
+Low light,No correction,ssim,0.609,0.568,0.637,6
+Low light,Histogram equalisation,psnr,16.369,13.135,20.657,6
+Low light,Histogram equalisation,ssim,0.776,0.663,0.924,6
+Low light,Histogram equalisation,ms,3.747,2.854,6.363,6
+Low light,CLAHE,psnr,15.216,11.32,19.199,6
+Low light,CLAHE,ssim,0.873,0.823,0.913,6
+Low light,CLAHE,ms,4.451,3.831,5.505,6
+Low light,Gamma correction,psnr,17.947,12.835,20.169,6
+Low light,Gamma correction,ssim,0.854,0.761,0.902,6
+Low light,Gamma correction,ms,3.297,2.948,3.795,6
+Edges,Sobel,f1_noisy,0.919,0.811,0.964,6
+Edges,Sobel,f1_filtered,0.958,0.923,0.976,6
+Edges,Laplacian,f1_noisy,0.678,0.511,0.807,6
+Edges,Laplacian,f1_filtered,0.879,0.763,0.923,6
+Edges,Canny,f1_noisy,0.616,0.388,0.815,6
+Edges,Canny,f1_filtered,0.844,0.748,0.892,6
+Regions,Otsu threshold,count,79.833,45.0,153.0,6
+Regions,After morphology,count,20.667,9.0,43.0,6
+Regions,Watershed,count,3.833,1.0,11.0,6
+Matching: Rotated and scaled,SIFT,correct,431.333,300.0,536.0,6
+Matching: Rotated and scaled,SIFT,precision,0.965,0.938,0.988,6
+Matching: Rotated and scaled,SIFT,ms,80.656,67.954,89.733,6
+Matching: Also dim and noisy,SIFT,correct,193.333,67.0,303.0,6
+Matching: Also dim and noisy,SIFT,precision,0.873,0.761,0.965,6
+Matching: Also dim and noisy,SIFT,ms,75.726,64.818,82.656,6
+Matching: Rotated and scaled,ORB,correct,470.333,442.0,495.0,6
+Matching: Rotated and scaled,ORB,precision,0.958,0.929,0.98,6
+Matching: Rotated and scaled,ORB,ms,8.397,6.027,13.52,6
+Matching: Also dim and noisy,ORB,correct,350.167,284.0,416.0,6
+Matching: Also dim and noisy,ORB,precision,0.935,0.906,0.967,6
+Matching: Also dim and noisy,ORB,ms,7.4,6.068,9.58,6
+PCA on SIFT,8 values,variance,0.487,0.477,0.492,6
+PCA on SIFT,8 values,correct,403.167,289.0,491.0,6
+PCA on SIFT,8 values,precision,0.86,0.785,0.901,6
+PCA on SIFT,8 values,ms,3.564,1.621,4.684,6
+PCA on SIFT,16 values,variance,0.653,0.64,0.659,6
+PCA on SIFT,16 values,correct,423.167,300.0,520.0,6
+PCA on SIFT,16 values,precision,0.922,0.843,0.953,6
+PCA on SIFT,16 values,ms,3.871,1.731,4.93,6
+PCA on SIFT,32 values,variance,0.81,0.803,0.814,6
+PCA on SIFT,32 values,correct,426.5,300.0,524.0,6
+PCA on SIFT,32 values,precision,0.944,0.883,0.978,6
+PCA on SIFT,32 values,ms,4.693,2.039,6.033,6
+PCA on SIFT,64 values,variance,0.932,0.93,0.934,6
+PCA on SIFT,64 values,correct,429.833,300.0,532.0,6
+PCA on SIFT,64 values,precision,0.958,0.921,0.986,6
+PCA on SIFT,64 values,ms,7.328,2.853,9.709,6
+PCA on SIFT,128 values,variance,1.0,1.0,1.0,6
+PCA on SIFT,128 values,correct,431.333,300.0,536.0,6
+PCA on SIFT,128 values,precision,0.965,0.938,0.988,6
+PCA on SIFT,128 values,ms,13.435,5.659,17.461,6
+Chosen pipeline,Before,psnr,10.987,8.496,13.112,6
+Chosen pipeline,Before,ssim,0.411,0.385,0.453,6
+Chosen pipeline,After,psnr,17.612,12.672,19.905,6
+Chosen pipeline,After,ssim,0.711,0.575,0.78,6
+Chosen pipeline,After,ms,18.525,14.966,27.082,6
+Pipeline options,"Gaussian, filter first",psnr,17.553,12.702,19.878,6
+Pipeline options,"Gaussian, filter first",ssim,0.709,0.592,0.772,6
+Pipeline options,"Gaussian, gamma first",psnr,17.575,12.633,19.909,6
+Pipeline options,"Gaussian, gamma first",ssim,0.715,0.604,0.776,6
+Pipeline options,"Median, filter first",psnr,17.506,12.684,19.849,6
+Pipeline options,"Median, filter first",ssim,0.661,0.511,0.742,6
+Pipeline options,"Median, gamma first",psnr,17.481,12.631,19.894,6
+Pipeline options,"Median, gamma first",ssim,0.666,0.519,0.746,6
+Pipeline options,"Bilateral, filter first",psnr,17.53,12.711,19.831,6
+Pipeline options,"Bilateral, filter first",ssim,0.685,0.532,0.765,6
+Pipeline options,"Bilateral, gamma first",psnr,17.612,12.672,19.905,6
+Pipeline options,"Bilateral, gamma first",ssim,0.711,0.575,0.78,6
+Pipeline options,"Non-local means, filter first",psnr,17.693,12.728,19.978,6
+Pipeline options,"Non-local means, filter first",ssim,0.689,0.548,0.759,6
+Pipeline options,"Non-local means, gamma first",psnr,17.412,12.56,19.738,6
+Pipeline options,"Non-local means, gamma first",ssim,0.66,0.499,0.741,6
