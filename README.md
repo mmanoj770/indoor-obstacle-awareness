@@ -13,6 +13,7 @@ Mini project for 24ADI009 Computer Vision, Team 17: Manoj M, Pranesh M, Siddhart
 | D1 | [Team details and problem statement](D1/Team17_D1_IndoorObstacleAwareness.pdf) | Done |
 | D2 | [Literature, dataset and pipeline](D2/Team17_D2_IndoorObstacleAwareness.pdf) | Done |
 | D3 | [Preprocessing and features](D3/Team17_D3_IndoorObstacleAwareness.pdf) | Done |
+| R1 | [Mid Review I slides](R1/Team17_R1_IndoorObstacleAwareness.pptx) | Ready |
 | D4 | Camera calibration and distance | Not started |
 | D5 | Object detector and metrics | Not started |
 | D6, D7 | Transformer comparison, full demo and report | Not started |
