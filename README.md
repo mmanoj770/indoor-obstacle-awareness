@@ -14,7 +14,7 @@ Mini project for 24ADI009 Computer Vision, Team 17: Manoj M, Pranesh M, Siddhart
 | D2 | [Literature, dataset and pipeline](D2/Team17_D2_IndoorObstacleAwareness.pdf) | Done |
 | D3 | [Preprocessing and features](D3/Team17_D3_IndoorObstacleAwareness.pdf) | Done |
 | R1 | [Mid Review I slides](R1/Team17_R1_IndoorObstacleAwareness.pptx) | Ready |
-| D4 | Camera calibration and distance | Not started |
+| D4 | Camera calibration and distance ([photo guide](D4/D4_Photo_Guide.pdf)) | Code ready, photos to be taken |
 | D5 | Object detector and metrics | Not started |
 | D6, D7 | Transformer comparison, full demo and report | Not started |
 
@@ -35,6 +35,21 @@ python scripts/draw_samples.py    # draws the labelled boxes on the sample photo
 python scripts/count_classes.py   # counts our classes in the official label files
 python scripts/run_d3.py          # runs every D3 experiment (about one minute)
 ```
+
+## D4: calibration and distance
+
+Print [the checkerboard](D4/checkerboard_A4.pdf) at 100% and take the photos described in [the guide](D4/D4_Photo_Guide.pdf). Then run, in this order:
+
+```bash
+python scripts/d4_1_calibrate.py                    # camera matrix and lens distortion
+python scripts/d4_2_floor.py --tape-height 1.20     # camera height and tilt; use your own lens height
+python scripts/d4_3_mark.py                         # click where each object meets the floor
+python scripts/d4_4_evaluate.py                     # estimated against taped distance
+```
+
+The method draws a ray through the point where the object meets the floor and finds where that ray hits the floor plane. The code is in `src/geometry.py`.
+
+`python tests/test_d4.py` checks the code on a simulated camera with known values. It is a check of the code, not a result for a real camera. Real results will be added once the photos are taken.
 
 ## D3 results
 

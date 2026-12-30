@@ -9,3 +9,6 @@ runs/
 weights/
 *.pt
 *.onnx
+# D4 photos stay private until the team has checked them
+data/calibration/*.[jJhHpP]*
+data/distance/*.[jJhHpP]*

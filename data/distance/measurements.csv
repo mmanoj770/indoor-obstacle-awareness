@@ -1,0 +1,11 @@
+file,object,true_distance_m,true_direction,u,v
+d01.jpg,chair,1.00,ahead,,
+d02.jpg,chair,2.00,ahead,,
+d03.jpg,chair,3.00,ahead,,
+d04.jpg,chair,4.00,ahead,,
+d05.jpg,chair,5.00,ahead,,
+d06.jpg,chair,2.00,left,,
+d07.jpg,chair,3.00,left,,
+d08.jpg,chair,2.00,right,,
+d09.jpg,chair,3.00,right,,
+d10.jpg,table,3.00,ahead,,
