@@ -1,0 +1,11 @@
+.DS_Store
+~$*
+__pycache__/
+.venv/
+# large files stay outside GitHub
+data/raw/
+data/open_images/
+runs/
+weights/
+*.pt
+*.onnx
